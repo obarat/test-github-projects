@@ -1,0 +1,81 @@
+name: Create Issue from User Story
+
+on:
+  push:
+    paths:
+      - 'docs/user-stories/**.md'
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  create-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Detect new or modified user story files
+        id: detect
+        run: |
+          FILES=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'docs/user-stories/**.md')
+          if [ -z "$FILES" ]; then
+            echo "files=" >> "$GITHUB_OUTPUT"
+          else
+            EOF=$(dd if=/dev/urandom bs=15 count=1 status=none | base64)
+            echo "files<<$EOF" >> "$GITHUB_OUTPUT"
+            echo "$FILES" >> "$GITHUB_OUTPUT"
+            echo "$EOF" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Create GitHub Issues
+        if: steps.detect.outputs.files != ''
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const fs = require('fs');
+
+            const files = `${{ steps.detect.outputs.files }}`.trim().split('\n').filter(Boolean);
+
+            for (const file of files) {
+              console.log(`Processing: ${file}`);
+              const content = fs.readFileSync(file, 'utf8').trim();
+
+              // Title = first H1 line
+              const titleMatch = content.match(/^#\s+(.+)$/m);
+              if (!titleMatch) {
+                console.log(`⚠️  Skipping ${file} — no H1 heading found.`);
+                continue;
+              }
+              const title = titleMatch[1].trim();
+
+              // Body = everything after the H1 line, trimmed
+              const body = content.replace(/^#\s+.+\n*/m, '').trim();
+
+              // Skip if an open issue with this title already exists
+              const existing = await github.rest.issues.listForRepo({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                state: 'open',
+                per_page: 100,
+              });
+
+              if (existing.data.find(i => i.title === title)) {
+                console.log(`⚠️  Skipping "${title}" — duplicate open issue.`);
+                continue;
+              }
+
+              const issue = await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title: title,
+                body: body,
+                labels: ['user-story'],
+              });
+
+              console.log(`✅ Created issue #${issue.data.number}: ${title}`);
+            }
