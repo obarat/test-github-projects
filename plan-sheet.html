@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deck Privacy Screen — Installation Plan Sheet</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9pt;
+    color: #111;
+    background: #fff;
+    width: 8.5in;
+    padding: 0.35in;
+  }
+
+  /* ── TITLE BLOCK ── */
+  .title-block {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10pt;
+    border-bottom: 2px solid #222;
+    padding-bottom: 6pt;
+    margin-bottom: 7pt;
+    align-items: start;
+  }
+  .title-block h1 {
+    font-size: 13pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 2pt;
+  }
+  .title-block .subtitle {
+    font-size: 8pt;
+    color: #555;
+    margin-bottom: 5pt;
+  }
+  .title-block .meta {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 2pt 10pt;
+    font-size: 8pt;
+  }
+  .title-block .meta .lbl { color: #666; }
+  .title-block .meta .val { font-weight: 700; }
+  .products {
+    display: flex;
+    gap: 8pt;
+    align-items: flex-start;
+  }
+  .product-item {
+    text-align: center;
+    font-size: 6.5pt;
+    color: #444;
+    line-height: 1.4;
+  }
+  .product-item img {
+    display: block;
+    height: 50pt;
+    width: 68pt;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+    margin-bottom: 2pt;
+  }
+  .product-item strong { display: block; font-size: 7pt; }
+
+  /* ── SECTION HEADINGS ── */
+  h2 {
+    font-size: 7.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 2pt;
+    margin-bottom: 5pt;
+    margin-top: 7pt;
+    color: #222;
+  }
+
+  /* ── DIAGRAM ── */
+  .diagram-wrap { width: 100%; margin-bottom: 5pt; }
+  svg.diagram { width: 100%; height: auto; display: block; }
+
+  /* ── 3-COL LOWER ── */
+  .lower {
+    display: grid;
+    grid-template-columns: 1.05fr 1fr 1.2fr;
+    gap: 9pt;
+  }
+
+  /* ── TABLES ── */
+  table { width: 100%; border-collapse: collapse; font-size: 7.5pt; }
+  thead th {
+    background: #222; color: #fff;
+    padding: 2.5pt 4pt; font-size: 7pt; font-weight: 700; text-align: left;
+  }
+  thead th.r { text-align: right; }
+  td { padding: 2pt 4pt; border-bottom: 1px solid #e4e4e4; vertical-align: top; line-height: 1.35; }
+  td.r { text-align: right; }
+  tr:nth-child(even) td { background: #f7f7f7; }
+
+  /* ── NOTES ── */
+  .notes ol { padding-left: 12pt; }
+  .notes li { margin-bottom: 3pt; line-height: 1.35; font-size: 7.5pt; }
+
+  /* ── CALLOUT BOXES ── */
+  .callout {
+    border: 1.5px solid #444; border-radius: 3px;
+    padding: 4pt 5pt; margin-top: 4pt;
+    font-size: 7.5pt; background: #f5f5f5; line-height: 1.4;
+  }
+  .callout .ct { font-weight: 700; font-size: 7.5pt; display: block; margin-bottom: 1pt; }
+  .callout.warn { border-color: #b00; }
+  .callout.warn .ct { color: #b00; }
+
+  /* ── PRINT ── */
+  @page { size: letter; margin: 0.35in; }
+  @media print { body { padding: 0; } }
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════
+     TITLE BLOCK
+════════════════════════════════════════════ -->
+<div class="title-block">
+  <div>
+    <h1>Deck Privacy Screen — Installation Plan</h1>
+    <p class="subtitle">System: Sunbelly Standard Privacy Screens &amp; Posts &nbsp;·&nbsp; Color: Black</p>
+    <div class="meta">
+      <span class="lbl">Date:</span>         <span class="val">________________</span>
+      <span class="lbl">Fixed run:</span>     <span class="val">184"</span>
+      <span class="lbl">Prepared by:</span>   <span class="val">________________</span>
+      <span class="lbl">Fin. height:</span>   <span class="val">73"</span>
+    </div>
+  </div>
+  <div class="products">
+    <div class="product-item">
+      <img src="https://compositedeckdirect.com/cdn/shop/products/High_tide_privacy_1.png?v=1659033554"
+           alt="Sunbelly High Tide">
+      <strong>Decorative Screen</strong>
+      High Tide · Black · ×4<br>(S1–S4)
+    </div>
+    <div class="product-item">
+      <img src="https://compositedeckdirect.com/cdn/shop/files/black_solid.jpg?v=1753382352"
+           alt="Sunbelly Solid">
+      <strong>Solid Screen</strong>
+      Solid · Black · ×1<br>(cut filler)
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════
+     ELEVATION DIAGRAM
+════════════════════════════════════════════ -->
+<h2>Front Elevation — 184" Fixed Run &nbsp;(Left → Right) &nbsp;·&nbsp; All dims in inches &nbsp;·&nbsp; NTS</h2>
+<div class="diagram-wrap">
+<!--
+  COORDINATE SYSTEM
+  ViewBox: 0 0 760 195
+  Height callout area: x=6–34
+  Diagram x-span: x=50 to x=690 → 640px for 184"
+  Scale: 640/184 = 3.4783 px/in
+
+  Post x positions:
+    P1:  0–3"       → x=50.0,  w=10.4
+    P2: 41.5–44.5"  → x=194.3, w=10.4
+    P3: 80.5–83.5"  → x=330.0, w=10.4
+    P4: 119.5–122.5"→ x=465.6, w=10.4
+    P5: 158.5–161.5"→ x=601.3, w=10.4
+    P6: 181–184"    → x=679.6, w=10.4
+
+  Post centers (for C/C dims):
+    P1c=55.2  P2c=199.5  P3c=335.2
+    P4c=470.8  P5c=606.5  P6c=684.8
+-->
+<svg class="diagram" viewBox="0 0 760 195" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="scrn" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#d4e8e4"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7aab9e" stroke-width="1"/>
+    </pattern>
+    <pattern id="fill" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#eee"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#bbb" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <!-- ══ HEIGHT CALLOUT (left side) ══ -->
+  <!-- Horizontal ref ticks at top and bottom of assembly -->
+  <line x1="16" y1="48"  x2="34" y2="48"  stroke="#555" stroke-width="0.8"/>
+  <line x1="16" y1="138" x2="34" y2="138" stroke="#555" stroke-width="0.8"/>
+  <!-- Vertical shaft -->
+  <line x1="24" y1="52"  x2="24" y2="134" stroke="#555" stroke-width="0.9"/>
+  <!-- Manual arrowheads -->
+  <polygon points="20,54  24,48  28,54"  fill="#555"/>
+  <polygon points="20,132 24,138 28,132" fill="#555"/>
+  <!-- Label (rotated) -->
+  <text transform="rotate(-90,11,93)" x="11" y="93"
+        text-anchor="middle" font-size="7" font-weight="bold"
+        fill="#333" font-family="Arial,sans-serif">73" FIN. HT.</text>
+
+  <!-- ══ OVERALL DIM LINE — text ABOVE line ══ -->
+  <!-- Line at y=13, ticks, text at y=10 -->
+  <line x1="50"  y1="13" x2="690" y2="13" stroke="#111" stroke-width="1.2"/>
+  <line x1="50"  y1="9"  x2="50"  y2="17" stroke="#111" stroke-width="1.5"/>
+  <line x1="690" y1="9"  x2="690" y2="17" stroke="#111" stroke-width="1.5"/>
+  <text x="370" y="10" text-anchor="middle" font-size="8.5" font-weight="bold"
+        fill="#111" font-family="Arial,sans-serif">Total fixed run: 184"</text>
+
+  <!-- ══ CENTER-TO-CENTER DIM LINES — text ABOVE line ══ -->
+  <!-- Witness lines from post centers up to dim line at y=28 -->
+  <line x1="55.2"  y1="28" x2="55.2"  y2="48" stroke="#999" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="199.5" y1="28" x2="199.5" y2="48" stroke="#999" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="335.2" y1="28" x2="335.2" y2="48" stroke="#999" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="470.8" y1="28" x2="470.8" y2="48" stroke="#999" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="606.5" y1="28" x2="606.5" y2="48" stroke="#999" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <line x1="684.8" y1="28" x2="684.8" y2="48" stroke="#999" stroke-width="0.5" stroke-dasharray="2,2"/>
+
+  <!-- C/C label -->
+  <text x="42" y="32" text-anchor="end" font-size="5.5" fill="#888" font-family="Arial,sans-serif">C/C ↔</text>
+
+  <!-- P1c–P2c: 41.5" -->
+  <line x1="55.2"  y1="28" x2="199.5" y2="28" stroke="#555" stroke-width="0.8"/>
+  <line x1="55.2"  y1="25" x2="55.2"  y2="31" stroke="#555" stroke-width="0.8"/>
+  <line x1="199.5" y1="25" x2="199.5" y2="31" stroke="#555" stroke-width="0.8"/>
+  <text x="127.4" y="25" text-anchor="middle" font-size="6.5" fill="#444" font-family="Arial,sans-serif">41.5"</text>
+
+  <!-- P2c–P3c: 39" -->
+  <line x1="199.5" y1="28" x2="335.2" y2="28" stroke="#555" stroke-width="0.8"/>
+  <line x1="335.2" y1="25" x2="335.2" y2="31" stroke="#555" stroke-width="0.8"/>
+  <text x="267.4" y="25" text-anchor="middle" font-size="6.5" fill="#444" font-family="Arial,sans-serif">39"</text>
+
+  <!-- P3c–P4c: 39" -->
+  <line x1="335.2" y1="28" x2="470.8" y2="28" stroke="#555" stroke-width="0.8"/>
+  <line x1="470.8" y1="25" x2="470.8" y2="31" stroke="#555" stroke-width="0.8"/>
+  <text x="403.0" y="25" text-anchor="middle" font-size="6.5" fill="#444" font-family="Arial,sans-serif">39"</text>
+
+  <!-- P4c–P5c: 39" -->
+  <line x1="470.8" y1="28" x2="606.5" y2="28" stroke="#555" stroke-width="0.8"/>
+  <line x1="606.5" y1="25" x2="606.5" y2="31" stroke="#555" stroke-width="0.8"/>
+  <text x="538.7" y="25" text-anchor="middle" font-size="6.5" fill="#444" font-family="Arial,sans-serif">39"</text>
+
+  <!-- P5c–P6c: 22.5" -->
+  <line x1="606.5" y1="28" x2="684.8" y2="28" stroke="#555" stroke-width="0.8"/>
+  <line x1="684.8" y1="25" x2="684.8" y2="31" stroke="#555" stroke-width="0.8"/>
+  <text x="645.7" y="25" text-anchor="middle" font-size="6.5" fill="#444" font-family="Arial,sans-serif">22.5"</text>
+
+  <!-- ══ POST NAME LABELS ══ -->
+  <text x="55.2"  y="44" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#111" font-family="Arial,sans-serif">P1</text>
+  <text x="199.5" y="44" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#111" font-family="Arial,sans-serif">P2</text>
+  <text x="335.2" y="44" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#111" font-family="Arial,sans-serif">P3</text>
+  <text x="470.8" y="44" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#111" font-family="Arial,sans-serif">P4</text>
+  <text x="606.5" y="44" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#111" font-family="Arial,sans-serif">P5</text>
+  <text x="684.8" y="44" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#111" font-family="Arial,sans-serif">P6</text>
+
+  <!-- ══ SUNBELLY SCREENS (S1–S4) ══ -->
+  <rect x="60.4"  y="48" width="133.9" height="90" fill="url(#scrn)" stroke="#5a9a8a" stroke-width="0.8"/>
+  <text x="127.4" y="88"  text-anchor="middle" font-size="9" font-weight="bold" fill="#1a4a3a" font-family="Arial,sans-serif">S1</text>
+  <text x="127.4" y="101" text-anchor="middle" font-size="8" fill="#2a6a5a" font-family="Arial,sans-serif">36"</text>
+
+  <rect x="204.8" y="48" width="125.2" height="90" fill="url(#scrn)" stroke="#5a9a8a" stroke-width="0.8"/>
+  <text x="267.4" y="88"  text-anchor="middle" font-size="9" font-weight="bold" fill="#1a4a3a" font-family="Arial,sans-serif">S2</text>
+  <text x="267.4" y="101" text-anchor="middle" font-size="8" fill="#2a6a5a" font-family="Arial,sans-serif">36"</text>
+
+  <rect x="340.4" y="48" width="125.2" height="90" fill="url(#scrn)" stroke="#5a9a8a" stroke-width="0.8"/>
+  <text x="403.0" y="88"  text-anchor="middle" font-size="9" font-weight="bold" fill="#1a4a3a" font-family="Arial,sans-serif">S3</text>
+  <text x="403.0" y="101" text-anchor="middle" font-size="8" fill="#2a6a5a" font-family="Arial,sans-serif">36"</text>
+
+  <rect x="476.1" y="48" width="125.2" height="90" fill="url(#scrn)" stroke="#5a9a8a" stroke-width="0.8"/>
+  <text x="538.7" y="88"  text-anchor="middle" font-size="9" font-weight="bold" fill="#1a4a3a" font-family="Arial,sans-serif">S4</text>
+  <text x="538.7" y="101" text-anchor="middle" font-size="8" fill="#2a6a5a" font-family="Arial,sans-serif">36"</text>
+
+  <!-- ══ CUT SOLID FILLER ══ -->
+  <rect x="611.7" y="48" width="67.8" height="90" fill="url(#fill)" stroke="#333" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="645.6" y="83"  text-anchor="middle" font-size="7.5" font-weight="bold" fill="#111" font-family="Arial,sans-serif">Cut Solid</text>
+  <text x="645.6" y="94"  text-anchor="middle" font-size="7.5" font-weight="bold" fill="#111" font-family="Arial,sans-serif">Filler</text>
+  <text x="645.6" y="105" text-anchor="middle" font-size="6.5" fill="#555" font-family="Arial,sans-serif">field opening</text>
+  <text x="645.6" y="115" text-anchor="middle" font-size="9" font-weight="bold" fill="#b00" font-family="Arial,sans-serif">19.5"</text>
+
+  <!-- ══ POSTS (drawn over screens) ══ -->
+  <rect x="50.0"  y="48" width="10.4" height="90" fill="#222"/>
+  <rect x="194.3" y="48" width="10.4" height="90" fill="#222"/>
+  <rect x="330.0" y="48" width="10.4" height="90" fill="#222"/>
+  <rect x="465.6" y="48" width="10.4" height="90" fill="#222"/>
+  <rect x="601.3" y="48" width="10.4" height="90" fill="#222"/>
+  <rect x="679.6" y="48" width="10.4" height="90" fill="#222"/>
+
+  <!-- ══ BOTTOM DIM LINES — text ABOVE lines at y=149 ══ -->
+  <!-- 4-screen Sunbelly set span -->
+  <line x1="50"   y1="149" x2="611.7" y2="149" stroke="#444" stroke-width="0.8"/>
+  <line x1="50"   y1="145" x2="50"   y2="153" stroke="#444" stroke-width="1"/>
+  <line x1="611.7" y1="145" x2="611.7" y2="153" stroke="#444" stroke-width="1"/>
+  <text x="330.9" y="146" text-anchor="middle" font-size="7" fill="#333" font-family="Arial,sans-serif">4-screen Sunbelly set: 161.5"</text>
+
+  <!-- Filler field opening span -->
+  <line x1="611.7" y1="149" x2="679.6" y2="149" stroke="#b00" stroke-width="0.8"/>
+  <line x1="679.6" y1="145" x2="679.6" y2="153" stroke="#b00" stroke-width="1"/>
+  <text x="645.6" y="146" text-anchor="middle" font-size="7" fill="#b00" font-family="Arial,sans-serif">19.5" field</text>
+
+  <!-- ══ ADJACENT RAILING RE-ATTACH ARROWS (below all dims) ══ -->
+  <!-- P1 -->
+  <line x1="55.2" y1="159" x2="55.2" y2="171" stroke="#e07000" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="51.2,169 55.2,176 59.2,169" fill="#e07000"/>
+  <text x="55.2" y="182" text-anchor="middle" font-size="6" fill="#e07000" font-family="Arial,sans-serif">Adj. railing</text>
+  <text x="55.2" y="189" text-anchor="middle" font-size="6" fill="#e07000" font-family="Arial,sans-serif">re-attach ↓</text>
+
+  <!-- P6 -->
+  <line x1="684.8" y1="159" x2="684.8" y2="171" stroke="#e07000" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="680.8,169 684.8,176 688.8,169" fill="#e07000"/>
+  <text x="684.8" y="182" text-anchor="middle" font-size="6" fill="#e07000" font-family="Arial,sans-serif">Adj. railing</text>
+  <text x="684.8" y="189" text-anchor="middle" font-size="6" fill="#e07000" font-family="Arial,sans-serif">re-attach ↓</text>
+
+  <!-- ══ LEGEND (bottom, centered) ══ -->
+  <rect x="268" y="182" width="8" height="7" fill="url(#scrn)" stroke="#5a9a8a" stroke-width="0.5"/>
+  <text x="278" y="188" font-size="6.5" fill="#333" font-family="Arial,sans-serif">Decorative screen (High Tide)</text>
+
+  <rect x="405" y="182" width="8" height="7" fill="url(#fill)" stroke="#555" stroke-width="0.5"/>
+  <text x="415" y="188" font-size="6.5" fill="#333" font-family="Arial,sans-serif">Cut Solid filler</text>
+
+  <rect x="490" y="182" width="8" height="7" fill="#222"/>
+  <text x="500" y="188" font-size="6.5" fill="#333" font-family="Arial,sans-serif">Post (3"×3"×72", typ. all)</text>
+
+  <line x1="615" y1="182" x2="615" y2="189" stroke="#e07000" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="619" y="188" font-size="6.5" fill="#e07000" font-family="Arial,sans-serif">Adj. railing re-attach</text>
+
+</svg>
+</div>
+
+<!-- ════════════════════════════════════════════
+     LOWER 3-COLUMN SECTION
+════════════════════════════════════════════ -->
+<div class="lower">
+
+  <!-- COL 1: POST TABLE + MATH -->
+  <div>
+    <h2>Post Positions (from P1 face = 0")</h2>
+    <table>
+      <thead>
+        <tr><th>Post</th><th class="r">Start</th><th class="r">End</th><th class="r">Center</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>P1</td><td class="r">0"</td><td class="r">3"</td><td class="r">1.5"</td></tr>
+        <tr><td>P2</td><td class="r">41.5"</td><td class="r">44.5"</td><td class="r">43"</td></tr>
+        <tr><td>P3</td><td class="r">80.5"</td><td class="r">83.5"</td><td class="r">82"</td></tr>
+        <tr><td>P4</td><td class="r">119.5"</td><td class="r">122.5"</td><td class="r">121"</td></tr>
+        <tr><td>P5</td><td class="r">158.5"</td><td class="r">161.5"</td><td class="r">160"</td></tr>
+        <tr><td>P6</td><td class="r">181"</td><td class="r">184"</td><td class="r">182.5"</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:6.5pt;color:#666;margin-top:3pt;">All dims from P1 outside face. Middle posts shared — no double-count.</p>
+
+    <h2 style="margin-top:6pt;">Width Math</h2>
+    <table>
+      <tbody>
+        <tr><td>Fixed run</td><td class="r"><strong>184"</strong></td></tr>
+        <tr><td>4-screen Sunbelly set (P1–P5)</td><td class="r">161.5"</td></tr>
+        <tr><td>P6 end post</td><td class="r">3"</td></tr>
+        <tr><td style="font-weight:700;color:#b00;">Field opening (cut filler)</td>
+            <td class="r" style="font-weight:700;color:#b00;">19.5"</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- COL 2: ORDER LIST -->
+  <div>
+    <h2>Order List</h2>
+    <table>
+      <thead><tr><th>Qty</th><th>Item</th></tr></thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:700;white-space:nowrap;">4×</td>
+          <td>Sunbelly decorative privacy screen — <strong>High Tide, Black, Standard</strong></td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;white-space:nowrap;">1×</td>
+          <td>Sunbelly Solid privacy screen — <strong>Solid, Black, Standard</strong> (field-cut to 19.5")</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;white-space:nowrap;">6×</td>
+          <td>Sunbelly standard post — 72" tall, 3"×3"</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;white-space:nowrap;">6×</td>
+          <td>Sunbelly L-bracket sets (one set per post)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;white-space:nowrap;">0×</td>
+          <td>Spacers (none required)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;white-space:nowrap;">—</td>
+          <td>Structural post fasteners — 4 screws × 6 posts = 24 screws</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;white-space:nowrap;">—</td>
+          <td>Bracket fasteners — 5 screws × 6 bracket sets = 30 screws</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;white-space:nowrap;">—</td>
+          <td>Blocking/framing under all 6 post locations</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- COL 3: INSTALLATION NOTES -->
+  <div class="notes">
+    <h2>Installation Notes</h2>
+    <ol>
+      <li><strong>Remove existing railing</strong> along this entire side. P1 replaces the left corner post; P6 replaces the right corner post.</li>
+      <li><strong>Adjacent perpendicular railings</strong> at both ends must be re-attached to the new P1 and P6. Confirm compatible bracket hardware before install.</li>
+      <li>Add <strong>blocking/framing under each post</strong> location before fastening.</li>
+      <li><strong>Install 4-screen set first</strong> (P1 through P5 with S1–S4).</li>
+      <li>Install P6, then <strong>field-measure the opening</strong> between P5 end and P6 face before cutting the Solid filler. Do not pre-cut.</li>
+      <li>Verify total run is <strong>184"</strong> after P1 and P6 are set.</li>
+    </ol>
+
+    <div class="callout" style="margin-top:5pt;">
+      <span class="ct">Fastening Spec (Sunbelly)</span>
+      4 structural deck screws per post &nbsp;·&nbsp; 5 screws per L-bracket set
+    </div>
+
+    <div class="callout warn" style="margin-top:4pt;">
+      <span class="ct">⚠ Code &amp; Field Note</span>
+      If deck is elevated, verify local guard rail height (min 42"; this screen is 73" ✓) and lateral load requirements (200 lb min) before replacing railing. Field-measure the 19.5" filler opening after P5 and P6 are set — do not pre-cut.
+    </div>
+  </div>
+
+</div><!-- end .lower -->
+
+</body>
+</html>
